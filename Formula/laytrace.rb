@@ -1,28 +1,28 @@
 class Laytrace < Formula
   desc "Visualize Pulumi previews and AWS CDK changes"
   homepage "https://github.com/maciejpvp/Laytrace"
-  version "0.2.3"
+  version "0.2.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.3/laytrace_0.2.3_darwin_arm64.tar.gz"
-      sha256 "4e29abf79cb297b6660771ed5987a621bebfbd0033fc843ce946adbfceeacc3d"
+      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.4/laytrace_0.2.4_darwin_arm64.tar.gz"
+      sha256 "083debe9ff0ec7925fd6da7b8b32ca7570371f980b07f96426b7e65bbdd44fae"
     end
     on_intel do
-      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.3/laytrace_0.2.3_darwin_amd64.tar.gz"
-      sha256 "00b5b22283f028f44d3890da553494bb95591fad915d63bcc1b15b525c3019b9"
+      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.4/laytrace_0.2.4_darwin_amd64.tar.gz"
+      sha256 "71f916049efb3e59632c498b04cc0febc3eff75d09661c87d8b4feaf2ade9534"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.3/laytrace_0.2.3_linux_arm64.tar.gz"
-      sha256 "152ab2eab68b40584bf3b98f5675e1a7de8778152a67bba241802b660f73255c"
+      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.4/laytrace_0.2.4_linux_arm64.tar.gz"
+      sha256 "ed7a8e5630a7e511be22a2bb5e3785061ec688d912af495337dc500ad79089b8"
     end
     on_intel do
-      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.3/laytrace_0.2.3_linux_amd64.tar.gz"
-      sha256 "f58126d1d709e1b4aabaccfc55b78778d8bf4948d5f67735e7b499848a8eb3c8"
+      url "https://github.com/maciejpvp/Laytrace/releases/download/v0.2.4/laytrace_0.2.4_linux_amd64.tar.gz"
+      sha256 "c812b67f9a1e021622d2c23991a13990022c655fcaf0f984c6397bf07ebd4215"
     end
   end
 
